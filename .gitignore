@@ -1,0 +1,24 @@
+# Generic .gitignore for PHP/HTML projects
+# Dependency directories
+node_modules/
+vendor/
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE/editor folders
+.idea/
+.vscode/
+
+# Log files
+*.log
+
+# Misc
+coverage/
+public/uploads/
